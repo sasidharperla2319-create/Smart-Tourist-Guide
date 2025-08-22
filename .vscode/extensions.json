@@ -1,0 +1,14 @@
+{
+	"recommendations": [
+		"bmewburn.vscode-intelephense-client",
+		"xdebug.php-pack",
+		"junstyle.php-cs-fixer",
+		"esbenp.prettier-vscode",
+		"dbaeumer.vscode-eslint",
+		"ms-azuretools.vscode-docker",
+		"formulahendry.code-runner",
+		"bradlc.vscode-tailwindcss",
+		"eamodio.gitlens",
+		"streetsidesoftware.code-spell-checker"
+	]
+}

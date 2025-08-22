@@ -1,0 +1,25 @@
+{
+	"files.exclude": {
+		"**/.git": true,
+		"**/node_modules": true,
+		"**/vendor": true
+	},
+	"files.associations": {
+		"*.php": "php",
+		"*.html": "html",
+		"*.css": "css",
+		"*.js": "javascript"
+	},
+	"files.insertFinalNewline": true,
+	"files.trimTrailingWhitespace": true,
+	"editor.tabSize": 1,
+	"editor.detectIndentation": false,
+	"editor.formatOnSave": true,
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"prettier.useTabs": true,
+	"prettier.tabWidth": 1,
+	"prettier.singleQuote": false,
+	"php.validate.enable": true,
+	"php.validate.executablePath": "/usr/bin/php",
+	"intelephense.files.maxSize": 5000000
+}
