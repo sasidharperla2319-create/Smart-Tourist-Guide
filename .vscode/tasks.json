@@ -1,0 +1,22 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run PHP server (:8000)",
+			"type": "shell",
+			"command": "php -S localhost:8000 -t ${workspaceFolder}",
+			"problemMatcher": [],
+			"isBackground": true,
+			"presentation": {
+				"reveal": "always",
+				"panel": "dedicated"
+			}
+		},
+		{
+			"label": "Open index.html",
+			"type": "shell",
+			"command": "xdg-open ${workspaceFolder}/index.html || open ${workspaceFolder}/index.html || start ${workspaceFolder}/index.html",
+			"problemMatcher": []
+		}
+	]
+}
